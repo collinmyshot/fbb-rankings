@@ -10,8 +10,8 @@
 // to ADP order. On the live site, sql/reset_ranks.sql does the same.
 window.TR_CONFIG = {
   dataUrl: 'data/players.json',
-  supabaseUrl: '',
-  supabaseKey: '',
+  supabaseUrl: 'https://jgzripzzxqpwuymcpcxp.supabase.co',
+  supabaseKey: 'sb_publishable_bPu8k_9qv7G-S6yR5UNu-w_jOXnyiMa',
   emailDomain: 'example.com',
   ranksReset: '2026-11-25 test run 2'
 };
