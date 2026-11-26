@@ -1,0 +1,140 @@
+{
+  "built_at": "2026-11-25 21:40 PST",
+  "source": "fbb-tools Draft Lab (draftLabServer, run headless), Export values sheets Hitters + Pitchers",
+  "draft_season": 2027,
+  "settings": {
+    "league": "12 teams $260 14 hitters, 7 SP 70 / 30 split Roto: 5 hitting, 5 pitching categories (SV excluded)",
+    "teams": 12,
+    "scoring": "roto",
+    "projections": "Collin's weights PA from ATC, IP from OOPSY Min 200 PA, 50 IP",
+    "blend": "Hitters: Steamer; PA from ATC, which has no rows yet, so from the blend. Pitchers: Steamer; IP from OOPSY, which has no rows yet, so from the blend.",
+    "systems_hitters": "Steamer",
+    "systems_pitchers": "Steamer",
+    "projections_without_rows": "In the blend: hitters Steamer; pitchers Steamer. No rows yet: ZiPS, ATC, THE BAT, THE BAT X, OOPSY. Their weights do nothing until they publish. Hitter playing time: ATC has no rows yet, so PA come from the weighted blend. Pitcher playing time: OOPSY has no rows yet, so IP come from the weighted blend.",
+    "adp_rule": "last 15 days; if fewer than 10 drafts, last 30 days (drafts = most picks of any one player)",
+    "adp_first_try": {
+      "days": 15,
+      "drafts": 10,
+      "receipt": "752 players, all contests, last 15 days"
+    },
+    "adp_used": {
+      "days": 15,
+      "drafts": 10,
+      "receipt": "752 players, all contests, last 15 days"
+    },
+    "every_other_input": "Draft Lab UI defaults (see draft_lab_defaults.json)"
+  },
+  "z_scores": "The Draft Lab's Player Values z-scores (Z-R through Z-Sum): each category per PA (hitters) or per IP (pitchers), against the rosterable pool; ERA and WHIP flipped so higher is better. Z-Sum weights them and adds playing time, so it is not the plain sum. Relievers are priced at ADP $ and have none.",
+  "fg_snapshot": [
+    {
+      "file": "proj batx bat",
+      "rows": {},
+      "fetched": "2026-08-03 15:49:06 PDT",
+      "error": "HTTP 500 from FanGraphs"
+    },
+    {
+      "file": "proj batx pit",
+      "rows": {},
+      "fetched": "2026-08-03 15:49:06 PDT",
+      "error": "HTTP 500 from FanGraphs"
+    },
+    {
+      "file": "proj steamer bat",
+      "rows": 4165,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj steamer pit",
+      "rows": 5170,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj zips bat",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj zips pit",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj atc bat",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj atc pit",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj thebat bat",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj thebat pit",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj thebatx bat",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj thebatx pit",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj oopsy bat",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    },
+    {
+      "file": "proj oopsy pit",
+      "rows": 0,
+      "fetched": "2026-11-19 12:59:35 PST",
+      "error": ""
+    }
+  ],
+  "counts": {
+    "hitters": 387,
+    "pitchers": 352,
+    "pools": {
+      "C": 48,
+      "1B": 60,
+      "2B": 56,
+      "3B": 59,
+      "SS": 58,
+      "OF": 158,
+      "UT": 28,
+      "SP": 250,
+      "RP": 102
+    },
+    "pools_with_adp": {
+      "C": 44,
+      "1B": 60,
+      "2B": 52,
+      "3B": 53,
+      "SS": 54,
+      "OF": 144,
+      "UT": 20,
+      "SP": 196,
+      "RP": 102
+    }
+  }
+}
